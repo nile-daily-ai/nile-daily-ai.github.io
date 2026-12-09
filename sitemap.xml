@@ -20,6 +20,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/about.html"/>
   </url>
   <url>
+    <loc>https://nile-daily-ai.github.io/en/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/"/>
+  </url>
+  <url>
     <loc>https://nile-daily-ai.github.io/en/about.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/about.html"/>
