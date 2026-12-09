@@ -131,4 +131,34 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/nubian-monuments-unesco.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/nubian-monuments-unesco.html"/>
   </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/deir-el-medina-strike.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/deir-el-medina-strike.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/deir-el-medina-strike.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/ancient-egypt-food.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/ancient-egypt-food.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/ancient-egypt-food.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/ancient-egypt-medicine.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/ancient-egypt-medicine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/ancient-egypt-medicine.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/women-ancient-egypt.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/women-ancient-egypt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/women-ancient-egypt.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/pyramids-wadi-al-jarf.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/pyramids-wadi-al-jarf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/pyramids-wadi-al-jarf.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/"/>
+  </url>
 </urlset>
