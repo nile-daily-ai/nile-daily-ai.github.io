@@ -161,4 +161,29 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/"/>
   </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/egyptian-scribe-school.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/egyptian-scribe-school.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/egyptian-scribe-school.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/papyrus-making.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/papyrus-making.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/papyrus-making.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/egyptian-calendar.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/egyptian-calendar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/egyptian-calendar.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/tomb-robbery-trial.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/tomb-robbery-trial.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/tomb-robbery-trial.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/hatshepsut-punt-expedition.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/hatshepsut-punt-expedition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/hatshepsut-punt-expedition.html"/>
+  </url>
 </urlset>
