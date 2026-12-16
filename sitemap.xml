@@ -357,4 +357,14 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/nefertiti-bust.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/nefertiti-bust.html"/>
   </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/egyptians-in-wwi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/egyptians-in-wwi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/egyptians-in-wwi.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/citadel-of-saladin.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/citadel-of-saladin.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/citadel-of-saladin.html"/>
+  </url>
 </urlset>
