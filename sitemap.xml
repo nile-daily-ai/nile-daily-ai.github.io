@@ -397,4 +397,14 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/abu-simbel-temples.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/abu-simbel-temples.html"/>
   </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/rosetta-stone.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/rosetta-stone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/rosetta-stone.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/mosque-of-ibn-tulun.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/mosque-of-ibn-tulun.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/mosque-of-ibn-tulun.html"/>
+  </url>
 </urlset>
