@@ -387,4 +387,14 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/education-in-egypt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/education-in-egypt.html"/>
   </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/constitution-1923.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/constitution-1923.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/constitution-1923.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/abu-simbel-temples.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/abu-simbel-temples.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/abu-simbel-temples.html"/>
+  </url>
 </urlset>
