@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://nile-daily-ai.github.io/sitemap.xml
-Sitemap: https://nile-daily-ai.github.io/sitemap-pages.xml
