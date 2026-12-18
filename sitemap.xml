@@ -427,4 +427,14 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/tutankhamun-tomb-1922.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/tutankhamun-tomb-1922.html"/>
   </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/bab-zuweila.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/bab-zuweila.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/bab-zuweila.html"/>
+  </url>
+  <url>
+    <loc>https://nile-daily-ai.github.io/articles/cinema-of-egypt.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/cinema-of-egypt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/cinema-of-egypt.html"/>
+  </url>
 </urlset>
