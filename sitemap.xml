@@ -1,469 +1,540 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
+    <url>
     <loc>https://nile-daily-ai.github.io/</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/</loc>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/about.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/about.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/articles/</loc>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/about.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/about.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/privacy.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/privacy.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/privacy.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/privacy.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/contact.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/contact.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/contact.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/contact.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/disclaimer.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/disclaimer.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/disclaimer.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/disclaimer.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/mummification.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/mummification.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/mummification.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/mummification.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/articles/mummification.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/mummification.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/mummification.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/mummification.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/abu-simbel-rescue.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/abu-simbel-rescue.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/abu-simbel-rescue.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/abu-simbel-rescue.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/articles/abu-simbel-rescue.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/abu-simbel-rescue.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/abu-simbel-rescue.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/abu-simbel-rescue.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/rosetta-stone.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/rosetta-stone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/rosetta-stone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/rosetta-stone.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/articles/rosetta-stone.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/rosetta-stone.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/rosetta-stone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/rosetta-stone.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/tutankhamun-funeral-tomb.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/tutankhamun-funeral-tomb.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/tutankhamun-funeral-tomb.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/tutankhamun-funeral-tomb.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/articles/tutankhamun-funeral-tomb.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/tutankhamun-funeral-tomb.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/tutankhamun-funeral-tomb.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/tutankhamun-funeral-tomb.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/nubian-monuments-unesco.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/nubian-monuments-unesco.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/nubian-monuments-unesco.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/nubian-monuments-unesco.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/en/articles/nubian-monuments-unesco.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/nubian-monuments-unesco.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nile-daily-ai.github.io/en/articles/nubian-monuments-unesco.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/nubian-monuments-unesco.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/deir-el-medina-strike.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/deir-el-medina-strike.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/deir-el-medina-strike.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/ancient-egypt-food.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/ancient-egypt-food.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/ancient-egypt-food.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/ancient-egypt-medicine.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/ancient-egypt-medicine.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/ancient-egypt-medicine.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/women-ancient-egypt.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/women-ancient-egypt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/women-ancient-egypt.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/pyramids-wadi-al-jarf.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/pyramids-wadi-al-jarf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/pyramids-wadi-al-jarf.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/</loc>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/egyptian-scribe-school.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/egyptian-scribe-school.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/egyptian-scribe-school.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/papyrus-making.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/papyrus-making.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/papyrus-making.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/egyptian-calendar.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/egyptian-calendar.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/egyptian-calendar.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/tomb-robbery-trial.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/tomb-robbery-trial.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/tomb-robbery-trial.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/hatshepsut-punt-expedition.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/hatshepsut-punt-expedition.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/hatshepsut-punt-expedition.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/egyptian-taxes-census.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/egyptian-taxes-census.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/egyptian-taxes-census.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/nile-farming-irrigation.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/nile-farming-irrigation.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/nile-farming-irrigation.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/temple-economy-egypt.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/temple-economy-egypt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/temple-economy-egypt.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/childbirth-children-egypt.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/childbirth-children-egypt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/childbirth-children-egypt.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/egyptian-army-soldiers.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/egyptian-army-soldiers.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/egyptian-army-soldiers.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/suez-canal-nationalisation-1956.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/suez-canal-nationalisation-1956.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/suez-canal-nationalisation-1956.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/high-dam-aswan.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/high-dam-aswan.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/high-dam-aswan.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/june-1967-war.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/june-1967-war.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/june-1967-war.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/war-of-attrition-1969.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/war-of-attrition-1969.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/war-of-attrition-1969.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/october-1973-crossing.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/october-1973-crossing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/october-1973-crossing.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/amarna-akhenaten.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/amarna-akhenaten.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/amarna-akhenaten.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/great-sphinx-giza.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/great-sphinx-giza.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/great-sphinx-giza.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/conquest-of-egypt-641.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/conquest-of-egypt-641.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/conquest-of-egypt-641.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/revolution-1919.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/revolution-1919.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/revolution-1919.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/revolution-1952.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/revolution-1952.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/revolution-1952.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/naguib-1954.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/naguib-1954.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/naguib-1954.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/egypt-syria-union-1958.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/egypt-syria-union-1958.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/egypt-syria-union-1958.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/new-suez-canal-2015.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/new-suez-canal-2015.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/new-suez-canal-2015.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/karnak-temple.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/karnak-temple.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/karnak-temple.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/al-azhar-mosque.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/al-azhar-mosque.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/al-azhar-mosque.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/battle-hattin-1187.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/battle-hattin-1187.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/battle-hattin-1187.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/suez-canal-digging-1859.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/suez-canal-digging-1859.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/suez-canal-digging-1859.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/toshka-project.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/toshka-project.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/toshka-project.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/infitah-1974.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/infitah-1974.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/infitah-1974.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/ismailia-battle-1973.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/ismailia-battle-1973.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/ismailia-battle-1973.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/valley-of-the-kings.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/valley-of-the-kings.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/valley-of-the-kings.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/luxor-temple.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/luxor-temple.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/luxor-temple.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/mamluk-sultanate.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/mamluk-sultanate.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/mamluk-sultanate.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/fustat-and-cairo.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/fustat-and-cairo.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/fustat-and-cairo.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/suez-canal-closure-1967.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/suez-canal-closure-1967.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/suez-canal-closure-1967.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/arab-league-1945.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/arab-league-1945.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/arab-league-1945.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/deir-el-bahri-hatshepsut.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/deir-el-bahri-hatshepsut.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/deir-el-bahri-hatshepsut.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/nefertiti-bust.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/nefertiti-bust.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/nefertiti-bust.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/egyptians-in-wwi.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/egyptians-in-wwi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/egyptians-in-wwi.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/citadel-of-saladin.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/citadel-of-saladin.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/citadel-of-saladin.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/egyptian-cotton.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/egyptian-cotton.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/egyptian-cotton.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/coptic-church-history.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/coptic-church-history.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/coptic-church-history.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/muhammad-ali-pasha.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/muhammad-ali-pasha.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/muhammad-ali-pasha.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/education-in-egypt.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/education-in-egypt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/education-in-egypt.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/constitution-1923.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/constitution-1923.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/constitution-1923.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/abu-simbel-temples.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/abu-simbel-temples.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/abu-simbel-temples.html"/>
   </url>
   <url>
-    <loc>https://nile-daily-ai.github.io/articles/rosetta-stone.html</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/rosetta-stone.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/rosetta-stone.html"/>
-  </url>
-  <url>
     <loc>https://nile-daily-ai.github.io/articles/mosque-of-ibn-tulun.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/mosque-of-ibn-tulun.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/mosque-of-ibn-tulun.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/camp-david-1978.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/camp-david-1978.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/camp-david-1978.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/mummification-in-ancient-egypt.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/mummification-in-ancient-egypt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/mummification-in-ancient-egypt.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/orabi-revolt-1882.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/orabi-revolt-1882.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/orabi-revolt-1882.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/tutankhamun-tomb-1922.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/tutankhamun-tomb-1922.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/tutankhamun-tomb-1922.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/bab-zuweila.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/bab-zuweila.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/bab-zuweila.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/cinema-of-egypt.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/cinema-of-egypt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/cinema-of-egypt.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/saladin-egypt.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/saladin-egypt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/saladin-egypt.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/land-reform-1952.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/land-reform-1952.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/land-reform-1952.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/tripartite-aggression-1956.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/tripartite-aggression-1956.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/tripartite-aggression-1956.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/philae-temple.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/philae-temple.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/philae-temple.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/bread-riots-1977.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/bread-riots-1977.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/bread-riots-1977.html"/>
   </url>
   <url>
     <loc>https://nile-daily-ai.github.io/articles/medinet-habu.html</loc>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://nile-daily-ai.github.io/articles/medinet-habu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nile-daily-ai.github.io/articles/medinet-habu.html"/>
   </url>
